@@ -1,0 +1,150 @@
+===============================
+💻 40 MOST IMPORTANT ALGORITHMS
+===============================
+
+🎯 GOAL:
+Master these 40 algorithms in 10 weeks 
+(1–2 hours daily, or your own pace)
+===============================
+
+📅 WEEK 1 – SEARCHING BASICS
+-------------------------------
+1. Linear Search
+2. Binary Search
+3. Jump Search
+4. Exponential Search
+5. Ternary Search
+
+🎯 Goal: Understand searching logic and complexity.
+
+===============================
+
+📅 WEEK 2 – SORTING ALGORITHMS
+-------------------------------
+6. Bubble Sort
+7. Selection Sort
+8. Insertion Sort
+9. Merge Sort
+10. Quick Sort
+11. Counting Sort / Radix Sort
+
+🎯 Goal: Learn sorting logic, stability, and complexity (O(n²) vs O(n log n)).
+
+===============================
+
+📅 WEEK 3 – MATH & BIT MANIPULATION
+-----------------------------------
+12. Euclidean Algorithm (GCD, LCM)
+13. Sieve of Eratosthenes (Prime numbers)
+14. Fast Exponentiation (Binary Power)
+15. Modular Arithmetic
+16. Bit Manipulation Tricks
+    → Check Power of 2
+    → Count Set Bits
+    → Single Number using XOR
+
+🎯 Goal: Strengthen mathematical and low-level problem-solving.
+
+===============================
+
+📅 WEEK 4 – RECURSION & BACKTRACKING
+-------------------------------------
+17. Factorial / Fibonacci using recursion
+18. Permutations Generation
+19. N-Queens Problem
+20. Subset / Power Set Generation
+
+🎯 Goal: Build recursion flow understanding and backtracking logic.
+
+===============================
+
+📅 WEEK 5 – ARRAYS & STRINGS PATTERNS
+--------------------------------------
+21. Two Pointer Technique
+22. Sliding Window Technique
+23. Kadane’s Algorithm (Max Subarray Sum)
+24. Prefix Sum Technique
+25. KMP Algorithm (Pattern Matching)
+26. Rabin-Karp Algorithm (String Search)
+
+🎯 Goal: Strengthen array and string-based problem solving.
+
+===============================
+
+📅 WEEK 6 – TREE BASICS
+------------------------
+27. Depth First Search (DFS)
+28. Breadth First Search (BFS)
+29. Lowest Common Ancestor (LCA)
+30. Diameter / Height of Binary Tree
+
+🎯 Goal: Understand tree traversal & recursive logic.
+
+===============================
+
+📅 WEEK 7 – GRAPH ALGORITHMS (Part 1)
+--------------------------------------
+31. DFS on Graph
+32. BFS on Graph
+33. Topological Sort
+
+🎯 Goal: Build intuition for graph traversal & ordering.
+
+===============================
+
+📅 WEEK 8 – GRAPH ALGORITHMS (Part 2)
+--------------------------------------
+34. Dijkstra’s Algorithm (Shortest Path)
+35. Bellman-Ford Algorithm
+36. Floyd–Warshall Algorithm
+37. Kruskal’s Algorithm (MST)
+38. Prim’s Algorithm (MST)
+
+🎯 Goal: Learn shortest paths and minimum spanning trees.
+
+===============================
+
+📅 WEEK 9 – DYNAMIC PROGRAMMING (Part 1)
+-----------------------------------------
+39. 0/1 Knapsack Problem
+40. Longest Common Subsequence (LCS)
+
+🎯 Goal: Learn DP tabulation vs memoization.
+
+===============================
+
+📅 WEEK 10 – DYNAMIC PROGRAMMING (Part 2)
+------------------------------------------
+41. Longest Increasing Subsequence (LIS)
+42. Coin Change Problem
+(+ Optional Advanced)
+43. Edit Distance
+44. Subset Sum
+
+🎯 Goal: Practice DP patterns and understand overlapping subproblems.
+
+===============================
+💡 AFTER WEEK 10 (REVISION)
+-------------------------------
+• Revise all algorithms once.
+• Practice 100 problems using these.
+• Focus on pattern recognition.
+• Build mini-projects using sorting/searching + recursion + graphs.
+
+===============================
+📘 OPTIONAL ADVANCED (Bonus)
+-------------------------------
+45. Union-Find (Disjoint Set)
+46. Trie (Prefix Tree)
+47. Segment Tree / Fenwick Tree
+48. Heap (Priority Queue)
+49. Top-K Elements (Heap use-case)
+50. KMP vs Rabin-Karp comparison
+
+===============================
+
+🎯 FINAL ADVICE:
+Don’t rush. Understand **why** each algorithm exists and **when** to use it.
+That’s how you become a strong problem solver.
+
+===============================
